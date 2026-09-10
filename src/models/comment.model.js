@@ -22,4 +22,4 @@ const commentSchema = new Schema(
 
 commentSchema.plugin(mongooseAggregatePaginate);
 
-export const Commet = moongoose.model("Comment",commentSchema)
+export const Comment = moongoose.model("Comment",commentSchema)
